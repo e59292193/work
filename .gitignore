@@ -1,0 +1,31 @@
+# 大文件和系统文件
+*.exe
+*.dll
+*.bak
+*.bak2
+*.mdb
+*.ini
+*.config
+*.xml
+*.pdf
+*.uploading.cfg
+
+# 目录
+log/
+data/
+kerneldlls/
+sys/
+Language/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE
+.vscode/
+.idea/
+*.suo
+*.user
